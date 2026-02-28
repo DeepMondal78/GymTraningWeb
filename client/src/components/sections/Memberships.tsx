@@ -11,7 +11,7 @@ gsap.registerPlugin(ScrollTrigger);
 const plans = [
   {
     name: "Basic",
-    price: "29",
+    price: "499",
     period: "/mo",
     description: "Perfect for beginners starting their journey.",
     features: [
@@ -24,7 +24,7 @@ const plans = [
   },
   {
     name: "Pro",
-    price: "59",
+    price: "799",
     period: "/mo",
     description: "The ideal plan for dedicated fitness enthusiasts.",
     features: [
@@ -38,7 +38,7 @@ const plans = [
   },
   {
     name: "Elite",
-    price: "99",
+    price: "999",
     period: "/mo",
     description: "Complete VIP experience with personalized coaching.",
     features: [
@@ -108,7 +108,7 @@ export function Memberships() {
               <p className="text-muted-foreground text-sm h-10">{plan.description}</p>
               
               <div className="my-8 flex items-baseline">
-                <span className="text-primary font-bold text-3xl">$</span>
+                <span className="text-primary font-bold text-3xl">₹</span>
                 <span className="text-white font-display font-bold text-6xl leading-none">{plan.price}</span>
                 <span className="text-muted-foreground ml-2">{plan.period}</span>
               </div>

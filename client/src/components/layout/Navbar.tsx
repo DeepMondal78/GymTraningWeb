@@ -38,7 +38,7 @@ export function Navbar() {
           <a href="#home" className="flex items-center gap-2 group">
             <Dumbbell className="w-8 h-8 text-primary transition-transform group-hover:rotate-12" />
             <span className="font-display font-bold text-2xl tracking-wider text-white">
-              IRON<span className="text-primary">CORE</span>
+              GET IN SHAPE GYM<span className="text-primary">& FITNESS CENTRE</span>
             </span>
           </a>
 

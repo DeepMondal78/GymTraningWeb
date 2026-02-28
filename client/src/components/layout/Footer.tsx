@@ -10,8 +10,8 @@ export function Footer() {
           <div className="space-y-6">
             <a href="#home" className="flex items-center gap-2">
               <Dumbbell className="w-8 h-8 text-primary" />
-              <span className="font-display font-bold text-3xl tracking-wider text-white">
-                IRON<span className="text-primary">CORE</span>
+              <span className="font-display font-bold text-xl tracking-wider text-white">
+                GET IN SHAPE GYM<span className="text-primary">& FITNESS CENTRE</span>
               </span>
             </a>
             <p className="text-muted-foreground leading-relaxed">
@@ -69,15 +69,15 @@ export function Footer() {
             <ul className="space-y-6">
               <li className="flex items-start gap-4 text-muted-foreground">
                 <MapPin className="w-5 h-5 text-primary shrink-0 mt-1" />
-                <span>123 Muscle Street, Fitness City, FC 90210</span>
+                <span>Fire station in Bangaon, West Bengal</span>
               </li>
               <li className="flex items-center gap-4 text-muted-foreground">
                 <Phone className="w-5 h-5 text-primary shrink-0" />
-                <span>+1 (555) 123-4567</span>
+                <span>+91 9876543210</span>
               </li>
               <li className="flex items-center gap-4 text-muted-foreground">
                 <Mail className="w-5 h-5 text-primary shrink-0" />
-                <span>join@ironcore.com</span>
+                <span>join@getinshape.com</span>
               </li>
             </ul>
           </div>
@@ -86,7 +86,7 @@ export function Footer() {
 
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-muted-foreground text-sm">
-            &copy; {new Date().getFullYear()} IronCore Fitness. All rights reserved.
+            &copy; {new Date().getFullYear()} Get in Shape Gym & Fitness Centre. All rights reserved.
           </p>
           <div className="flex gap-6 text-sm text-muted-foreground">
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
