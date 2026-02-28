@@ -1,0 +1,96 @@
+Build a modern, high-performance full-stack gym website using Next.js 14 (App Router), React, Tailwind CSS, GSAP, and Lenis smooth scrolling.
+
+The website is for a local gym center that currently has no website. The design should be premium, energetic, and conversion-focused.
+
+Tech Stack Requirements:
+- Next.js 14 (App Router)
+- React
+- Tailwind CSS
+- GSAP for animations
+- Lenis for smooth scrolling
+- Responsive design (mobile-first)
+- Optimized images
+- Clean folder structure
+- Reusable components
+- Server actions or API routes for contact form
+- SEO optimized metadata
+
+Design Style:
+- Dark theme (black + bold accent color like neon green or red)
+- Large bold typography
+- Fullscreen hero section
+- Smooth animated transitions
+- Scroll-based animations
+- Modern gym aesthetic (strong, powerful, energetic)
+
+Pages / Sections:
+
+1. Home (Hero Section)
+- Fullscreen hero with background image or video
+- Big bold heading: “Transform Your Body. Transform Your Life.”
+- Call-to-action buttons: “Join Now” and “View Plans”
+- Smooth entrance animation (GSAP)
+- Parallax or subtle scroll animation
+
+2. About Section
+- Gym introduction
+- Mission statement
+- Statistics (members, trainers, equipment)
+- Animated counters
+
+3. Services Section
+- Weight Training
+- Cardio Training
+- Personal Training
+- CrossFit
+- Each card with hover animation
+
+4. Membership Plans
+- Pricing cards (Basic, Standard, Premium)
+- Highlight recommended plan
+- Animated hover effect
+
+5. Trainers Section
+- Trainer cards with image, name, specialization
+- Subtle hover animation
+
+6. Gallery Section
+- Gym images grid
+- Lightbox effect
+
+7. Testimonials
+- Slider or animated testimonial section
+
+8. Contact Section
+- Contact form (name, phone, message)
+- API route to handle form submission
+- Embedded Google Map
+- Gym address and phone number
+
+9. Footer
+- Social links
+- Quick links
+- Copyright
+
+Animations:
+- Use GSAP for text reveal and section animations
+- Use ScrollTrigger for scroll-based animations
+- Integrate Lenis smooth scroll properly with ScrollTrigger
+
+Performance:
+- Use next/image
+- Lazy load images
+- Optimize fonts
+- Use dynamic imports if necessary
+
+Folder Structure:
+- app/
+- components/
+- lib/
+- styles/
+- hooks/
+- animations/
+
+Make the code clean, scalable, and production-ready.
+
+Generate all necessary files with proper implementation.
