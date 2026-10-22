@@ -50,6 +50,8 @@
   body {
     @apply bg-background text-foreground antialiased selection:bg-primary selection:text-black;
     font-family: var(--font-sans);
+    overflow-x: hidden;
+    scroll-behavior: smooth;
   }
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-display);
